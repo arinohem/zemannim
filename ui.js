@@ -468,9 +468,10 @@ function fmtTime(date, kind) {
 // Conto alla rovescia verso il prossimo orario: all'istante calcolato, al secondo, non al minuto arrotondato
 // mostrato nella riga (scelta del curatore, 2026-11-10). Senza secondi (impostazione cdSec): ore e minuti interi,
 // per difetto, così non si mostra mai più tempo di quanto ne resti; nell'ultimo minuto «meno di un minuto»
-function cdText(target) {
+// Gli altri orari del giorno non ancora passati (curatore, 2026-11-22): sempre ore e minuti (noSec)
+function cdText(target, noSec) {
   const s = Math.max(0, Math.ceil((target - Date.now()) / 1000));
-  if (!S.cdSec) {
+  if (noSec || !S.cdSec) {
     const l = L(), mm = Math.floor(s / 60), hh = Math.floor(mm / 60);
     return mm < 1 ? l.cdLt : `${l.cdIn} <bdi>${hh ? hh + ' ' + l.cdH + ' ' : ''}${mm % 60} ${l.cdMin}</bdi>`;
   }
@@ -636,7 +637,7 @@ function render() {
       // Tishʿà be-Aḇ comincia la sera: «בין השמשות שלו, אסור כיום הכיפורים» (Taʿaniyyoṯ 5:7)
       if (t.key === 'shqia' && tomorrow.fast && tomorrow.fast.key === 'av9') extra = (extra ? extra + ' · ' : '') + l.av9In;
       html += `<details class="row${i === nextIdx ? ' next' : ''}"><summary>
-        <span class="t">${fmtTime(t.date, z.r)}${i === nextIdx ? ` ◂<span class="cd" id="cd" data-t="${t.date.getTime()}">${cdText(t.date.getTime())}</span>` : ''}</span>
+        <span class="t">${fmtTime(t.date, z.r)}${i === nextIdx ? ` ◂<span class="cd" id="cd" data-t="${t.date.getTime()}">${cdText(t.date.getTime())}</span>` : nextIdx >= 0 && i > nextIdx ? `<span class="cd" data-t="${t.date.getTime()}">${cdText(t.date.getTime(), true)}</span>` : ''}</span>
         <span class="z"><span class="zhe" lang="he" dir="rtl">${z.he}</span>${cap() ? `<span class="zit">${z[S.lang]}</span>` : ''}${extra ? `<span class="tag">${extra}</span>` : ''}</span>
         </summary><div class="src">${l.source}${COLON()} ${esc(srcText(z))}${t.key === 'tzeth' ? ` · ${S.tzeth} min` : ''}</div></details>`;
     });
@@ -835,12 +836,12 @@ function backToLocation() {
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refreshLocation(); });
 setInterval(() => { if (!document.getElementById('sheet').classList.contains('open')) render(); }, 60000);
-// Ogni secondo si aggiorna solo il conto alla rovescia; all'istante dell'orario si ridisegna, e la riga seguente diventa la prossima
+// Ogni secondo si aggiornano solo i conti alla rovescia; all'istante del prossimo orario si ridisegna, e la riga seguente diventa la prossima
 setInterval(() => {
   const cd = document.getElementById('cd');
   if (!cd) return;
   if (Date.now() >= +cd.dataset.t) { if (!document.getElementById('sheet').classList.contains('open')) render(); }
-  else cd.innerHTML = cdText(+cd.dataset.t);
+  else document.querySelectorAll('.row .cd').forEach(c => { c.innerHTML = cdText(+c.dataset.t, c !== cd); });
 }, 1000);
 render();
 migratePlaces();

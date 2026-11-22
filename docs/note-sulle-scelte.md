@@ -56,7 +56,7 @@ Con l’impostazione spenta tutti gli orari sono arrotondati al minuto più vici
 
 ## Conto alla rovescia
 
-Nel giorno corrente, sotto il prossimo orario dell’elenco, l’app mostra il tempo che manca, al secondo. Con l’impostazione «senza secondi» lo mostra in ore e minuti interi, per difetto, e nell’ultimo minuto dice «meno di un minuto». Il conto è riferito all’istante calcolato, mentre l’orario della riga è arrotondato al minuto: i due possono differire di meno di un minuto. Per un termine arrotondato al minuto precedente il conto finisce dopo il minuto mostrato (un tramonto calcolato alle 16:50:33 è mostrato 16:50, e il conto arriva a zero 33 secondi dopo le 16:50:00); per un inizio arrotondato al minuto seguente finisce prima. Chi si regola sull’orario mostrato resta dal lato prudente. Non è una regola del MT. *Impostazione: con i secondi / senza secondi.*
+Nel giorno corrente, sotto ogni orario dell’elenco non ancora passato, l’app mostra il tempo che manca: al secondo sotto il prossimo, in ore e minuti interi, per difetto, sotto gli altri. Con l’impostazione «senza secondi» anche il prossimo è in ore e minuti, e nell’ultimo minuto dice «meno di un minuto». Il conto è riferito all’istante calcolato, mentre l’orario della riga è arrotondato al minuto: i due possono differire di meno di un minuto. Per un termine arrotondato al minuto precedente il conto finisce dopo il minuto mostrato (un tramonto calcolato alle 16:50:33 è mostrato 16:50, e il conto arriva a zero 33 secondi dopo le 16:50:00); per un inizio arrotondato al minuto seguente finisce prima. Chi si regola sull’orario mostrato resta dal lato prudente. Non è una regola del MT. *Impostazione, per il prossimo orario: con i secondi / senza secondi.*
 
 ## Nefilaṯ appàyim
 
