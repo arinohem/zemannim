@@ -395,8 +395,9 @@ function computeDay(rd, opt) {
   // ʿArḇiṯ appartiene al giorno ebraico che comincia la sera: si fa solo la sera che apre Yom ha-Kippurim.
   res.na = info.yomKippur ? { all: true, shahrith: true, minha: true, arvith: false } :
     { shahrith: !festive, minha: !festive && !ereb, arvith: tomorrow.yomKippur };
-  // Varianti segnalate dove il MT tace (scelte del curatore, 2026-11-11): vigilia di Kippur e di Ḥanukkà a Minḥà
-  // («alcuni la omettono»), vigilia di Rosh Ḥòḏesh a Minḥà (Shibbole ha-Leqeṭ § 30), 9 di Aḇ (rito italiano: solo a Minḥà)
+  // Varianti segnalate dove il MT tace (scelte del curatore, 2026-11-11 e 2026-12-18): vigilia di Kippur (rito italiano:
+  // né a Shaḥriṯ né a Minḥà), vigilia di Ḥanukkà a Minḥà («alcuni la omettono»), vigilia di Rosh Ḥòḏesh a Minḥà
+  // (Shibbole ha-Leqeṭ § 30), 9 di Aḇ (rito italiano: solo a Minḥà)
   const na = res.na;
   if (info.fast && info.fast.key === 'av9' && na.shahrith) na.variant = 'av9';
   else if (na.minha && tomorrow.yomKippur) na.variant = 'kippurEve';
