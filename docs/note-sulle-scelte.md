@@ -8,7 +8,7 @@ Ogni regola dell’app, con la fonte. Il testo del Mishné Torà è quello di me
 
 Il giorno va dal sorgere del sole al tramonto, diviso in 12 ore. La preghiera del mattino comincia «עם הנץ החמה» e il suo termine è la fine della quarta ora, «שהוא שליש היום» (Tefillà 3:1); Minḥà si può recitare «עד שתשקע החמה» (3:4).
 
-## Ṣeṯ ha-koḵaḇim: fine dello Shabbaṯ, delle feste e dei digiuni
+## Ṣeṯ ha-koḵaḇim: fine dello Shabbaṯ, delle feste e del 9 di Aḇ
 
 20 minuti fissi dopo il tramonto: «וזה העת כמו שליש שעה אחר שקיעת החמה» (Terumoṯ 7:2); lo stesso intervallo in Qiddush ha-Ḥòḏesh 14:6, «לאחר שקיעת החמה בכמו שליש שעה». In alternativa 18 minuti: ¾ di mil, con il mil di «שני חמשי שעה משעות ההשויה» (Comm. Pesaḥim 3:2). *Impostazione: 20 / 18.*
 
@@ -48,7 +48,7 @@ Al minuto precedente vanno i termini per lo Shemaʿ del mattino, per Shaḥriṯ
 
 Mezzogiorno è trattato come termine: fino a mezzogiorno chi ha lasciato passare le 4 ore può ancora recitare Shaḥriṯ (Tefillà 3:1), e da mezzogiorno la vigilia di Pèsaḥ il ḥameṣ è vietato (Ḥameṣ u-Maṣṣà 1:8). La mezzanotte è il termine preferibile per lo Shemaʿ della sera (Qeriʾaṯ Shemaʿ 1:10 [9]).
 
-ʿAloṯ ha-shàḥar è insieme un termine (lo Shemaʿ della sera per chi ha tardato, ʿArḇiṯ, il pasto prima di un digiuno) e un inizio (lo Shemaʿ del mattino e Shaḥriṯ in caso di necessità, la milà); nell’arrotondamento prevale l’inizio. Chi la usa come termine tenga conto che l’orario mostrato può superare quello calcolato di quasi un minuto.
+ʿAloṯ ha-shàḥar è insieme un termine (lo Shemaʿ della sera per chi ha tardato, ʿArḇiṯ, il pasto prima di un digiuno) e un inizio (lo Shemaʿ del mattino e Shaḥriṯ in caso di necessità, la milà); nell’arrotondamento prevale l’inizio. Chi la usa come termine tenga conto che l’orario mostrato può superare quello calcolato di quasi un minuto. Nei digiuni minori il tramonto è anche la fine del digiuno: chi lo usa così tenga conto che l’orario mostrato può precedere quello calcolato di quasi un minuto.
 
 Il sorgere del sole è arrotondato al minuto più vicino: è il momento in cui si finisce lo Shemaʿ e si comincia la ʿAmiḏà di Shaḥriṯ, e nessun verso è prudente per entrambi.
 
@@ -97,7 +97,7 @@ Si segnano il 3 di Tishrì, il 10 di Ṭeḇeṯ, il 17 di Tammuz e il 9 di Aḇ
 
 Nella nota del giorno compare la lettura della Torà: «ויחל משה» a Shaḥriṯ e a Minḥà; il 9 di Aḇ a Shaḥriṯ «כי תוליד בנים» (5:5; Tefillà 13:18). Il 17 di Tammuz si segue il rito italiano, scostandosi dal MT: come nel Maḥazor di Bologna del 1540–41 si legge di seguito, senza saltare, «ויחל משה ויפן וירד הכל על הסדר לפי שהוא כעין המאורע שבשבעה עשר בתמוז נשתברו הלוחות»; nel manoscritto romano del 1265 (Parigi, BnF hébr. 599) è uso di alcuni luoghi, e l’app ricorda che alcuni leggono come negli altri digiuni, secondo il MT. Le altre letture dei digiuni in questi testimoni coincidono con il MT.
 
-Il 9 di Aḇ comincia la sera prima: «לילו כיומו לכל דבר», e «ובין השמשות שלו, אסור כיום הכפורים» (5:7); per questo, la vigilia, la riga del tramonto lo segnala. Ogni digiuno finisce all’uscita delle stelle, con la stessa impostazione di 20 o 18 minuti.
+Il 9 di Aḇ comincia la sera prima: «לילו כיומו לכל דבר», e «ובין השמשות שלו, אסור כיום הכפורים» (5:7); per questo, la vigilia, la riga del tramonto lo segnala. Il 9 di Aḇ finisce all’uscita delle stelle, con la stessa impostazione di 20 o 18 minuti. Gli altri digiuni finiscono al tramonto, secondo la tradizione orale di ispirazione geonico-andaluso-maimonidea; nei passi letti il MT non ne fissa la fine.
 
 ## Conteggio del ʿÒmer
 

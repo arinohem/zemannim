@@ -632,8 +632,9 @@ function render() {
         else if (t.key === 'shqia' && !r.info.shabbath) extra = l.hanLight;
         else if (t.key === 'tzeth' && r.info.shabbath) extra += ' · ' + l.hanLight;
       }
-      // I digiuni finiscono all'uscita delle stelle (scelta dell'utente, 2026-11-03)
-      if (t.key === 'tzeth' && r.info.fast) extra = (extra ? extra + ' · ' : '') + l.fastOut;
+      // I digiuni minori finiscono al tramonto (curatore, 2026-12-20: tradizione orale; il MT non lo fissa);
+      // il 9 di Aḇ all'uscita delle stelle (scelta del curatore, 2026-11-03)
+      if (r.info.fast && t.key === (r.info.fast.key === 'av9' ? 'tzeth' : 'shqia')) extra = (extra ? extra + ' · ' : '') + l.fastOut;
       // Tishʿà be-Aḇ comincia la sera: «בין השמשות שלו, אסור כיום הכיפורים» (Taʿaniyyoṯ 5:7)
       if (t.key === 'shqia' && tomorrow.fast && tomorrow.fast.key === 'av9') extra = (extra ? extra + ' · ' : '') + l.av9In;
       html += `<details class="row${i === nextIdx ? ' next' : ''}"><summary>
